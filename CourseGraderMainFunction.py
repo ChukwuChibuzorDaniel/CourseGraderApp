@@ -27,8 +27,9 @@ while choice !="0":
         best_student=max(students_average_performance)
         best_student_index=students_average_performance.index(best_student)
         display_broad_sheet(number_of_subjects, class_size, students_record, class_list, 
-                    students_average_performance, subjects_list, best_subject_average_index,
+                    students_average_performance, subject_averages, subjects_list, best_subject_average_index,
                     best_subject_average, best_student_index, best_student)
+    
 print("BYE!")            
 
 
